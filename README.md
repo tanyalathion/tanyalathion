@@ -7,13 +7,6 @@
 
 - 🌱 I’m currently learning:
 - [x] React
-- [x] Swift
-- [ ] PHP
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tanyalathion&layout=pie)](https://github.com/anuraghazra/github-readme-stats)
- 
-### :metal: Projects
-- :point_right: I'm learning Swift and PHP
 
 ### :briefcase: Work experience
 - Web Project Manager / UniDistance (2024 - present)
@@ -25,7 +18,6 @@
 - Advertising Copywriter / M&C Saatchi (2012)
 
 ### :rocket: Certifications
-- iOS Developer Professional Certificate / Meta (pending) ⏳
 - iOS UI Developer Specialization / Meta (2025)
 - UX Designer Professional Certificate / Google (2025)
 
