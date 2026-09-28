@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tanya!</h1>
 <h3 align="center">A product enthusiast from Switzerland🇨🇭</h3>
 
-<p align="center">
-  <img src="https://blog.mindmanager.com/wp-content/uploads/2022/03/shutterstock_421087342.jpg" alt="Product Design">
-</p>
+<img src="./banner-light.svg" alt="Tanya Lathion — Design. Ship. Bridge." width="100%">
 
 - 🌱 I’m currently learning:
 - [x] React
