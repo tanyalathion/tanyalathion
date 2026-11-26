@@ -5,6 +5,7 @@
 
 - 🌱 I’m currently learning:
 - [x] React
+- [x] Psychology
 
 ### :briefcase: Work experience
 - Web Project Manager / UniDistance (2024 - present)
@@ -19,8 +20,10 @@
 - iOS UI Developer Specialization / Meta (2025)
 - UX Designer Professional Certificate / Google (2025)
 
-### :mortar_board: Education
+### :mortar_board: Certificates
 - Fullstack Web Developer / Le Wagon (2023)
 - UX Designer / SAWI (2022)
+
+### :mortar_board: Degrees
 - Executive Master Digital Marketing - Spec. Data-driven strategy / CREA (2022)
 - Bachelor of Art Art Direction - Spec. Copywriting / CREA (2011)
