@@ -20,7 +20,7 @@
 - iOS UI Developer Specialization / Meta (2025)
 - UX Designer Professional Certificate / Google (2025)
 
-### :mortar_board: Certificates
+### :scroll: Certificates
 - Fullstack Web Developer / Le Wagon (2023)
 - UX Designer / SAWI (2022)
 
