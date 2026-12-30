@@ -8,7 +8,8 @@
 - [x] Psychology
 
 ### :briefcase: Work experience
-- Web Project Manager / UniDistance (2024 - present)
+- Web & UX/UI Developer / UniDistance (2027 - present)
+- Web Project Manager / UniDistance (2024 - 2027)
 - Digital Project Manager / Groupe Mutuel (2023)
 - Web Content Manager / Groupe Mutuel (2018-2023)
 - Communication Specialist / Syngenta (2017-2018)
