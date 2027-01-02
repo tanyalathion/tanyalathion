@@ -4,7 +4,6 @@
 <img src="./banner-light.svg" alt="Tanya Lathion — Design. Ship. Bridge." width="100%">
 
 - 🌱 I’m currently learning:
-- [x] React
 - [x] Psychology
 
 ### :briefcase: Work experience
